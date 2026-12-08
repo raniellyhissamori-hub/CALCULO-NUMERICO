@@ -1,6 +1,6 @@
 # Cálculo Numérico — Algoritmos, Aproximações e Literatura Matemática
 
-> "A matemática pura é, à sua maneira, a poesia das ideias lógicas; o cálculo numérico é a arte de traduzir essa poesia para o mundo finito das máquinas."
+
 
 Este repositório reúne as atividades práticas, simulações e demonstrações desenvolvidas na disciplina de **Cálculo Numérico**. O objetivo central é explorar como problemas matemáticos contínuos são discretizados e resolvidos computacionalmente com controle de erro e eficiência algorítmica.
 
