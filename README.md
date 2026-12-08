@@ -1,7 +1,6 @@
 # Cálculo Numérico — Algoritmos, Aproximações e Literatura Matemática
 
 
-
 Este repositório reúne as atividades práticas, simulações e demonstrações desenvolvidas na disciplina de **Cálculo Numérico**. O objetivo central é explorar como problemas matemáticos contínuos são discretizados e resolvidos computacionalmente com controle de erro e eficiência algorítmica.
 
 ---
@@ -38,12 +37,12 @@ A cada ciclo, o erro residual diminui e o vetor aproximado orbita cada vez mais 
 
 | # | Atividade | Tema Principal | Formato / Acesso |
 | :-: | :--- | :--- | :--- |
-| **01** | **Atividade 1** | Fundamentos de Cálculo Numérico | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/atividade1Cnana.ipynb) |
-| **02** | **Atividade 2** | Métodos Numéricos e Implementação | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/calculo_numerico_atv2ana.ipynb) |
-| **03** | **Atividade 3** | Desenvolvimento Analítico e Notação | [Documento Mathcha](https://www.mathcha.io/editor/EllPVIpwI5gIGqhEeVrvOuDJXyvziyr8pwjtLZMZWB) |
+| **01** | **Atividade 1** | Fundamentos de Cálculo Numérico | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/atividade1.ipynb) |
+| **02** | **Atividade 2** | Métodos Numéricos e Implementação | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/Atividade%202.ipynb) |
+| **03** | **Atividade 3** | Desenvolvimento e Resolução | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/Atividade%203.ipynb) |
 | **04** | **Atividade 4** | Animação da Eliminação de Gauss | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/Anima%C3%A7%C3%A3o_da_Elimina%C3%A7%C3%A3o_de_Gauss.ipynb) |
 | **05** | **Atividade 5** | Resolução de Sistemas Lineares | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/Atividade_5.ipynb) |
-| **06** | **Atividade 6** | Método Iterativo de Gauss-Seidel | [Google Colab](https://colab.research.google.com/drive/1wfmPCRHZubKEeRMF1EPZhhYHwITXe_Ee?authuser=0#scrollTo=CsXBkKJwHq_X) |
+| **06** | **Atividade 6** | Método Iterativo de Gauss-Seidel | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/Atividade%202.ipynb) |
 | **07** | **Tarefa Extra** | Interpolação Polinomial e Análise de Erros | [Notebook (.ipynb)](https://github.com/raniellyhissamori-hub/CALCULO-NUMERICO/blob/main/Tarefa_Interpolacao_Erros_Ranielly.ipynb) |
 
 ---
